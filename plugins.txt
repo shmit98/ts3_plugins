@@ -1,0 +1,98 @@
+# Read by Game Shed. Written by publish.mjs. lock = no lets people open that plugin without updating.
+format = 1
+
+[bunnings-bandits]
+name = Bunnings Bandits
+version = 0.2.1
+dll = bunnings_bandits_win64.dll
+file = files/BunningsBandits-0.2.1.ts3_plugin
+size = 3397222
+sha256 = a10ee1704a70ea419a2dd06b9cd8f27bbcd94dffc9dcea294216e9ef5c164cee
+about = Steal a barbecue while a friend plays security. Blend in with the nannas.
+new = Checks with Game Shed that everyone has the same version.
+colour = #1d6b4f
+lock = yes
+
+[hopkart]
+name = HopKart
+version = 0.3.2
+dll = hopkart_win64.dll
+file = files/HopKart-0.3.2.ts3_plugin
+size = 5962182
+sha256 = 6adcd2d83f1238f8b5755acf1cb658ca9fdf874caa7b13e3e294f555c9a6bdfb
+about = Kart racing with your channel. Hop, drift and throw Jelly at your friends.
+new = Checks with Game Shed that everyone has the same version.
+colour = #1f6f8b
+lock = yes
+
+[last-shift]
+name = Last Shift
+version = 0.1.1
+dll = last_shift_win64.dll
+file = files/LastShift-0.1.1.ts3_plugin
+size = 6097198
+sha256 = 853686501a37aaa89e47580937593d3b67e59609d934d6fe6699813aa88a4db8
+about = Night shift in a gold mine, with something else down there. Three to eight workers, one way out.
+new = Checks with Game Shed that everyone has the same version.
+colour = #35302e
+lock = yes
+
+[scurvy-dogs]
+name = Scurvy Dogs
+version = 0.1.1
+dll = scurvy_dogs_win64.dll
+file = files/ScurvyDogs-0.1.1.ts3_plugin
+size = 4112691
+sha256 = 784277a5c0a79e3d837c597cd9a0bc1513385541768f0f7dc088a60fcf28bc13
+about = Two ships, two crews. Sink the other lot with cannons, kegs and cutlasses.
+new = Checks with Game Shed that everyone has the same version.
+colour = #27446e
+lock = yes
+
+[aussie-survivors]
+name = Aussie Survivors
+version = 0.1.1
+dll = aussie_survivors_win64.dll
+file = files/AussieSurvivors-0.1.1.ts3_plugin
+size = 310445
+sha256 = 0fa874894c65a9d884b3d1614a892f4cf222e5da22c4afebe2567206e4ff00c7
+about = Survive the local wildlife with up to five mates. Cards stack forever.
+new = Checks with Game Shed that everyone has the same version.
+colour = #a3521c
+lock = yes
+
+[drop-bear]
+name = Drop Bear
+version = 0.7
+dll = drop_bear_win64.dll
+file = files/DropBear-0.7.ts3_plugin
+size = 408343
+sha256 = 70d28f0b53e0ef50a5eab6d788d62f5b7b16e678d0c66bfd4c8aacd651044df7
+about = A night shift at an outback roadhouse, where someone isn't who they say they are.
+new = Checks with Game Shed that everyone has the same version.
+colour = #5a4a2f
+lock = yes
+
+[mr-music-man]
+name = Mr. Music Man
+version = 1.1
+dll = mr_music_man_win64.dll
+file = files/MrMusicMan-1.1.ts3_plugin
+size = 1646848
+sha256 = 11b4a937dffbdf4c3932b97b639437022a15fe2d03a7a9b9eb67bdadcbe2195c
+about = Search for a song or a sound, or paste a YouTube link, and play it to your channel.
+new = Checks with Game Shed that everyone has the same version.
+colour = #6b3a63
+lock = yes
+
+[game-shed]
+name = Game Shed
+version = 1.0
+dll = game_shed_win64.dll
+file = files/GameShed-1.0.ts3_plugin
+size = 421333
+sha256 = edb8f4573e99607a75f08fc0d07aa1a374cd369485f9cd4dd21dd280551b6bed
+about = Keeps your TeamSpeak games up to date and installs new ones.
+new = Checks with Game Shed that everyone has the same version.
+colour = #8c2f22
+lock = yes
