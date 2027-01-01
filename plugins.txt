@@ -59,17 +59,17 @@ kind = game
 
 [aussie-survivors]
 name = Aussie Survivors
-version = 0.1.1
+version = 0.2
 dll = aussie_survivors_win64.dll
-file = files/AussieSurvivors-0.1.1.ts3_plugin
-size = 310445
-sha256 = 0fa874894c65a9d884b3d1614a892f4cf222e5da22c4afebe2567206e4ff00c7
+file = files/AussieSurvivors-0.2.ts3_plugin
+size = 311701
+sha256 = b08516a78f09fd61da94d9b775b4ba7997b469d3955505f7e843beb96dc11c11
 about = Survive the local wildlife with up to five mates. Cards stack forever.
-new = Checks with Game Shed that everyone has the same version.
+new = Harder with more players, a bigger map, chests only boost cards you own, the newest weapon type wins, and blasts no longer hide boss shots.
+kind = game
+pic = pictures/aussie-survivors-d3bc55c1.jpg
 colour = #a3521c
 lock = yes
-pic = pictures/aussie-survivors-d3bc55c1.jpg
-kind = game
 
 [drop-bear]
 name = Drop Bear
