@@ -99,13 +99,54 @@ kind = utility
 
 [game-shed]
 name = Game Shed
-version = 1.1
+version = 1.2
 dll = game_shed_win64.dll
-file = files/GameShed-1.1.ts3_plugin
-size = 424396
-sha256 = 55c3ec4a4cbdc73ecd0d090d49a5b0f0a70df913638be85f07cb96a87c371f19
+file = files/GameShed-1.2.ts3_plugin
+size = 432385
+sha256 = 46afd36ec9759b702c921b43cdc10a958a1b800efef185cbc0e5bb70bf68d810
 about = Keeps your TeamSpeak games up to date and installs new ones.
-new = Your plugins now show as picture cards, sorted into games and utilities.
+new = New look, and updating no longer crashes TeamSpeak.
 kind = utility
 colour = #8c2f22
 lock = yes
+
+[greed]
+name = Greed
+version = 1.1
+dll = greed_win64.dll
+file = files/Greed-1.1.ts3_plugin
+size = 103422
+sha256 = 93db30bea6bf8acd61107f83d1a5883e7e5cbe86d5deb7e3b0eabca2926727ab
+dllsha256 = d02f7b137dade9498022b0edd642222a1108197bbd8e65d7cc235833496c2f78
+about = The quick version of the push-your-luck dice game. Up to six players, first past 5,000.
+kind = game
+colour = #0f5b4c
+lock = yes
+pic = pictures/greed-4403131b.jpg
+
+[greed-dice]
+name = Greed Dice
+version = 1.0
+dll = greed_dice_win64.dll
+file = files/GreedDice-1.0.ts3_plugin
+size = 678201
+sha256 = 2756edbadf1e58db063306382d8e7f89777bca9fc92393dc37d74d0fee9fe64e
+about = Push-your-luck dice on a pub table. Bank your points or risk the lot, with friends or the computer.
+kind = game
+colour = #1d4a37
+lock = yes
+pic = pictures/greed-dice-4d196a6d.jpg
+
+[tron]
+name = Light Cycles
+version = 1.1
+dll = tron_win64.dll
+file = files/LightCycles-1.1.ts3_plugin
+size = 98366
+sha256 = 21ba430ff2ad3eff29e2ca8b0bb16e71560b1ed6e9f0e4c80adb383d5094f2ca
+dllsha256 = 883e9013897fa46393aa92b8a02a2c8eb969132e27ebcb209ca65f1b1ed465a4
+about = Ride a light cycle and box your friends in with your trail. Boost, jump a wall, be the last one going. Up to 16 players.
+kind = game
+colour = #0b4f6c
+lock = yes
+pic = pictures/tron-499d9831.jpg
