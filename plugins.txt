@@ -99,13 +99,13 @@ kind = utility
 
 [game-shed]
 name = Game Shed
-version = 1.2
+version = 1.3
 dll = game_shed_win64.dll
-file = files/GameShed-1.2.ts3_plugin
-size = 432385
-sha256 = 46afd36ec9759b702c921b43cdc10a958a1b800efef185cbc0e5bb70bf68d810
+file = files/GameShed-1.3.ts3_plugin
+size = 445830
+sha256 = 85dc5af85ae1bf581f232062f95d0730b0536f33c27b191e2ed85be1b9dd4053
 about = Keeps your TeamSpeak games up to date and installs new ones.
-new = New look, and updating no longer crashes TeamSpeak.
+new = Rejoins once with the right identity. Each card has a cog with details and Uninstall.
 kind = utility
 colour = #8c2f22
 lock = yes
