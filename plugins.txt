@@ -73,12 +73,13 @@ kind = game
 
 [drop-bear]
 name = Drop Bear
-version = 0.7
+version = 0.8
 dll = drop_bear_win64.dll
-file = files/DropBear-0.7.ts3_plugin
-size = 408343
-sha256 = 70d28f0b53e0ef50a5eab6d788d62f5b7b16e678d0c66bfd4c8aacd651044df7
+file = files/DropBear-0.8.ts3_plugin
+size = 425370
+sha256 = 2126a93d5e954177e110c60cb02310a0cf021fada79d0665a8ba87f9d3e8171e
 about = A night shift at an outback roadhouse, where someone isn't who they say they are.
+new = A map on M, click names to ask questions, 52 shop items, and cartoon gore (18+) you can switch off.
 colour = #5a4a2f
 lock = yes
 pic = pictures/drop-bear-680ba1c3.jpg
