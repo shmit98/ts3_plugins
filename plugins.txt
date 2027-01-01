@@ -45,17 +45,17 @@ kind = game
 
 [scurvy-dogs]
 name = Scurvy Dogs
-version = 0.1.1
+version = 0.2
 dll = scurvy_dogs_win64.dll
-file = files/ScurvyDogs-0.1.1.ts3_plugin
-size = 4112691
-sha256 = 784277a5c0a79e3d837c597cd9a0bc1513385541768f0f7dc088a60fcf28bc13
+file = files/ScurvyDogs-0.2.ts3_plugin
+size = 4131057
+sha256 = 7862518a34a312e7c33266bbb0f190358865d072072ca217cc5fa436a5111f49
 about = Two ships, two crews. Sink the other lot with cannons, kegs and cutlasses.
-new = Checks with Game Shed that everyone has the same version.
+new = Rocks are solid on every map, a proper crosshair, and a respawn button (or press K)
+kind = game
+pic = pictures/scurvy-dogs-00af6293.jpg
 colour = #27446e
 lock = yes
-pic = pictures/scurvy-dogs-00af6293.jpg
-kind = game
 
 [aussie-survivors]
 name = Aussie Survivors
