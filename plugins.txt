@@ -179,3 +179,17 @@ kind = utility
 colour = #a3262f
 lock = yes
 pic = pictures/ytwatch-e135fe8d.jpg
+
+[shell-be-right]
+name = She'll Be Right
+version = 0.1
+dll = shell_be_right_win64.dll
+file = files/ShellBeRight-0.1.ts3_plugin
+size = 2749496
+sha256 = 1553adc83310cb23f4515b205ed81cddf42a0c3cc7f82e3009dc1976ea28e537
+about = Crew a clapped-out spaceship with up to five mates. Guns, shield, wheel and a very big barbie.
+new = First version: 8 stages, 4 bosses, up to six in the crew
+kind = game
+colour = #1f6f72
+lock = yes
+pic = pictures/shell-be-right-0aab3028.jpg
