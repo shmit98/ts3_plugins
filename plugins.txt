@@ -73,13 +73,13 @@ lock = yes
 
 [drop-bear]
 name = Drop Bear
-version = 0.9
+version = 0.9.1
 dll = drop_bear_win64.dll
-file = files/DropBear-0.9.ts3_plugin
-size = 450505
-sha256 = a7adae5fda195c8af6928bbf563130cabafa141f7e05fdd8df485329a540ef60
+file = files/DropBear-0.9.1.ts3_plugin
+size = 450511
+sha256 = 7bafd44d5b4a2611fecce4a46bb4da9973027a48b600477b1db37cf33edcf25c
 about = A night shift at an outback roadhouse, where someone isn't who they say they are.
-new = New amusement park map: a roller coaster you can be killed on, drop bears hiding in mascot costumes, and 15 new jobs.
+new = Fixes E for drop bears near a tree, vent or mascot. Amusement park map with a deadly roller coaster.
 colour = #5a4a2f
 lock = yes
 pic = pictures/drop-bear-680ba1c3.jpg
