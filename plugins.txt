@@ -45,13 +45,13 @@ kind = game
 
 [scurvy-dogs]
 name = Scurvy Dogs
-version = 0.2
+version = 0.3
 dll = scurvy_dogs_win64.dll
-file = files/ScurvyDogs-0.2.ts3_plugin
-size = 4131057
-sha256 = 7862518a34a312e7c33266bbb0f190358865d072072ca217cc5fa436a5111f49
+file = files/ScurvyDogs-0.3.ts3_plugin
+size = 6781249
+sha256 = 1f4bc1eab024faffbb90b68b5dcd21a8e854ace8784a936288c215c576f698ec
 about = Two ships, two crews. Sink the other lot with cannons, kegs and cutlasses.
-new = Rocks are solid on every map, a proper crosshair, and a respawn button (or press K)
+new = Proper music for the menu and the battle
 kind = game
 pic = pictures/scurvy-dogs-00af6293.jpg
 colour = #27446e
