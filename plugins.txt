@@ -235,3 +235,17 @@ kind = game
 colour = #3f7d2a
 lock = yes
 pic = pictures/six-and-out-56d7050f.jpg
+
+[bin-night]
+name = Bin Night
+version = 0.1
+dll = bin_night_win64.dll
+file = files/BinNight-0.1.ts3_plugin
+size = 5689292
+sha256 = 8199746e0ab91b89c7401e17de8069138ed3656fb0388edbf1449f44d291942a
+about = Prop hunt in a small town. Hide as household rubbish while inspectors listen for your real voice. Up to 12 people.
+new = First version
+kind = game
+colour = #a5301f
+lock = yes
+pic = pictures/bin-night-c3672188.jpg
