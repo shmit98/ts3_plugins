@@ -3,13 +3,13 @@ format = 1
 
 [bunnings-bandits]
 name = Bunnings Bandits
-version = 0.3
+version = 0.3.1
 dll = bunnings_bandits_win64.dll
-file = files/BunningsBandits-0.3.ts3_plugin
-size = 6783991
-sha256 = 4582682a46a3e47100f6e270d4727d928b1edf420e59ecda538ba4d1439ae0df
+file = files/BunningsBandits-0.3.1.ts3_plugin
+size = 6813012
+sha256 = 78699aa2cace20af28a8f2ca2c1a9440f96af226495823c31ebbab5916b86892
 about = Steal a barbecue while a friend plays security. Blend in with the nannas.
-new = Real music and recorded sound effects, and the music drops when someone talks.
+new = The sausage sizzle now loops smoothly. Also has real music and recorded sound effects.
 kind = game
 pic = pictures/bunnings-bandits-341ef9f2.jpg
 colour = #1d6b4f
