@@ -322,13 +322,13 @@ pic = pictures/bulldust-0f306fd6.jpg
 
 [bloody-nothing]
 name = Bloody Nothing
-version = 0.2
+version = 0.3
 dll = bloody_nothing_win64.dll
-file = files/BloodyNothing-0.2.ts3_plugin
-size = 1429398
-sha256 = 41dd0ebfb769a100e197759037302144b86157a3ccf37ed4161ba86170e17caf
+file = files/BloodyNothing-0.3.ts3_plugin
+size = 2899097
+sha256 = c51a4872178a5ecd669fba58937693fbf38b2a459271680b3b01c928ddab6dcf
 about = One of you is invisible, and the rest have guns, torches and a bad feeling. A 3D hunt for 3 to 9 people.
-new = Much darker and scarier, the Nothing is nearly invisible, a grenade that warps your vision, and a quicker pounce.
+new = Real gunfire, heavy gore, body cameras that break up, a one-click kill with a horrible breath before it, and flash grenades.
 kind = game
 colour = #3b2a20
 lock = yes
