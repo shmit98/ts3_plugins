@@ -59,13 +59,13 @@ lock = yes
 
 [aussie-survivors]
 name = Aussie Survivors
-version = 0.3
+version = 0.3.1
 dll = aussie_survivors_win64.dll
-file = files/AussieSurvivors-0.3.ts3_plugin
-size = 6527536
-sha256 = b63c30b4f42fec61ebd8193c2d6872cb3ea4f746fa99c7e988ba35803f3750f8
+file = files/AussieSurvivors-0.3.1.ts3_plugin
+size = 6695623
+sha256 = 93c48dfa74d2e301278c3c42779be858b85560e0727fb288240b8df4ab6e9fb5
 about = Survive the local wildlife with up to five mates. Cards stack forever.
-new = JS's own soundtrack: two Red Dust Riffs tracks that run into each other on the beat, muffled in the menus.
+new = Proper recorded sound effects: bosses, explosions, utes, didges and more.
 kind = game
 pic = pictures/aussie-survivors-d3bc55c1.jpg
 colour = #a3521c
