@@ -221,3 +221,17 @@ kind = game
 colour = #1f6f72
 lock = yes
 pic = pictures/shell-be-right-0aab3028.jpg
+
+[six-and-out]
+name = Six and Out
+version = 0.1
+dll = six_and_out_win64.dll
+file = files/SixAndOut-0.1.ts3_plugin
+size = 4585688
+sha256 = aa2dca4c5b6cc226eafed16d6bcbaf5e3c62895e9a913dac19532954b072ea1d
+about = Backyard cricket where the fielders cheat. Bat, bowl, sledge, and watch out for Mum. Up to 8 people.
+new = New game: backyard cricket where the fielders cheat, sledge and dob on each other
+kind = game
+colour = #3f7d2a
+lock = yes
+pic = pictures/six-and-out-56d7050f.jpg
