@@ -319,3 +319,17 @@ kind = game
 colour = #1f4a38
 lock = yes
 pic = pictures/bulldust-0f306fd6.jpg
+
+[bloody-nothing]
+name = Bloody Nothing
+version = 0.1
+dll = bloody_nothing_win64.dll
+file = files/BloodyNothing-0.1.ts3_plugin
+size = 1420677
+sha256 = 6e2d7c50b7efee57327e759cbe41b0b50630bd7b2db47f9a3c547f0372f68ff1
+about = One of you is invisible, and the rest have guns, torches and a bad feeling. A 3D hunt for 3 to 9 people.
+new = First version. One map, four squad classes, three kinds of Nothing, and computer players.
+kind = game
+colour = #3b2a20
+lock = yes
+pic = pictures/bloody-nothing-12296abf.jpg
