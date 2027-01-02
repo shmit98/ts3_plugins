@@ -292,6 +292,20 @@ colour = #1c2b2a
 lock = yes
 pic = pictures/stillwood-0f4d81d5.jpg
 
+[slasher]
+name = Slasher
+version = 0.1
+dll = slasher_win64.dll
+file = files/Slasher-0.1.ts3_plugin
+size = 8426322
+sha256 = e8514119c56d3cb7a77959dc87f8f558f290c181a988d74f0888414865b3ea7a
+about = One killer, everyone else. Five films with their own map, killer and way out. 1 to 8 people.
+new = First version. Five films, five killers, and everyone takes a turn.
+kind = game
+colour = #3a1420
+lock = yes
+pic = pictures/slasher-e2d0ae15.jpg
+
 [bulldust]
 name = Bulldust
 version = 0.1.0
