@@ -224,13 +224,13 @@ lock = yes
 
 [six-and-out]
 name = Six and Out
-version = 0.1.3
+version = 0.1.4
 dll = six_and_out_win64.dll
-file = files/SixAndOut-0.1.3.ts3_plugin
-size = 4150432
-sha256 = 67eb9536483d04233763f10af351c57144ad77f85ed0141e6696d309aefd469f
+file = files/SixAndOut-0.1.4.ts3_plugin
+size = 4061515
+sha256 = 435267c1b6c8718d60282a04a942b5cb47783c1fa38efa91c2d4408739de4e45
 about = Backyard cricket where the fielders cheat. Bat, bowl, sledge, and watch out for Mum. Up to 8 people.
-new = Proper sound effects: bat, bin, dog, crowd and a real backyard in the background
+new = The hose and backyard background now loop smoothly
 kind = game
 pic = pictures/six-and-out-56d7050f.jpg
 colour = #3f7d2a
