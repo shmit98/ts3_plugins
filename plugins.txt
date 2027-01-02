@@ -196,13 +196,13 @@ lock = yes
 
 [monkey-doom]
 name = Monkey See Monkey Doom
-version = 0.2
+version = 0.3
 dll = monkey_doom_win64.dll
-file = files/MonkeyDoom-0.2.ts3_plugin
-size = 6639818
-sha256 = 62aec4841f90b420639ca46faa71022926020c417b5c3850f69d91715747e92b
+file = files/MonkeyDoom-0.3.ts3_plugin
+size = 6720069
+sha256 = dcfe610124edd2d3a1b399cec40b3a88541f6c9ab315985784e09ad2d7e520bd
 about = One can't see, one can't hear, one can't speak. Defuse the bomb on the hyperdrive.
-new = Proper music for the menu and the rounds, new sound effects, and a gentler volume all round.
+new = Looping sounds now run smoothly, without starting and stopping each time round.
 kind = game
 pic = pictures/monkey-doom-41c4754f.jpg
 colour = #4a5b50
