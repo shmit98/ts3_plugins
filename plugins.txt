@@ -236,6 +236,20 @@ colour = #3f7d2a
 lock = yes
 pic = pictures/six-and-out-56d7050f.jpg
 
+[pub-golf]
+name = Pub Golf
+version = 0.1
+dll = pub_golf_win64.dll
+file = files/PubGolf-0.1.ts3_plugin
+size = 7281740
+sha256 = 6ed9b8fa9ec47c7717bf1bfd7e135253b25dedaf25a775a8ebe2174ec63435b0
+about = Mini golf through an Aussie pub, with everyone putting at once. Up to 8 people.
+new = First version. Nine holes, up to 8 players, everyone putts at once.
+kind = game
+colour = #12362b
+lock = yes
+pic = pictures/pub-golf-d019b54c.jpg
+
 [bin-night]
 name = Bin Night
 version = 0.1
