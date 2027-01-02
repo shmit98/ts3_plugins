@@ -45,13 +45,13 @@ kind = game
 
 [scurvy-dogs]
 name = Scurvy Dogs
-version = 0.3
+version = 0.4
 dll = scurvy_dogs_win64.dll
-file = files/ScurvyDogs-0.3.ts3_plugin
-size = 6781249
-sha256 = 1f4bc1eab024faffbb90b68b5dcd21a8e854ace8784a936288c215c576f698ec
+file = files/ScurvyDogs-0.4.ts3_plugin
+size = 7023833
+sha256 = 7a83a84f1702344753a8d2c03e21ebbe98e0b2672395792d5ad32a0f92bbdd34
 about = Two ships, two crews. Sink the other lot with cannons, kegs and cutlasses.
-new = Proper music for the menu and the battle
+new = Real sound effects: cannons, muskets, cutlasses, creaking timber and more
 kind = game
 pic = pictures/scurvy-dogs-00af6293.jpg
 colour = #27446e
