@@ -168,17 +168,45 @@ pic = pictures/croc-park-641900f2.jpg
 
 [ytwatch]
 name = YouTube Watch Together
-version = 2.2
+version = 3.0
 dll = ytwatch_win64.dll
-file = files/YouTubeWatchTogether-2.2.ts3_plugin
-size = 167419
-sha256 = ff139ffd72b8d6abe0ae7c2490804b98bec80622f83950ac0d840ce80d03d7e2
-dllsha256 = 3337dec879903ac40146018b8b95dfbcd9c4857a54a13f82d9340d69f65b5980
+file = files/YouTubeWatchTogether-3.0.ts3_plugin
+size = 283373
+sha256 = 6838677b06342f4d2b1c0b163d13b2dfa2d632f4f9aebf498d7f8313337daa64
 about = Watch YouTube in sync with everyone in your channel. Paste a link, press play, and it stays together.
+new = A shared queue: add videos and whole playlists, play next, drag to reorder, shuffle and repeat. New look, see who is watching, and videos stay closer in step.
 kind = utility
+pic = pictures/ytwatch-523ce155.jpg
 colour = #a3262f
 lock = yes
-pic = pictures/ytwatch-e135fe8d.jpg
+
+[tin-can-alley]
+name = Tin Can Alley
+version = 0.1
+dll = tin_can_alley_win64.dll
+file = files/TinCanAlley-0.1.ts3_plugin
+size = 1603173
+sha256 = 5f23642f9713ad3c7c40ea13bb1fa2b7cd91602ec03934c139890dc7c2a29c0b
+about = Aim trainer with the real sprays and movement of CS:GO, Rust and TF2. Seven drills, 30 guns, channel scores and shoot-offs.
+new = First version. Sprays and movement from CS:GO, Rust and TF2, seven drills, and shoot-offs with your channel.
+kind = game
+colour = #8a3a22
+lock = yes
+pic = pictures/tin-can-alley-698dbb5b.jpg
+
+[monkey-doom]
+name = Monkey See Monkey Doom
+version = 0.1
+dll = monkey_doom_win64.dll
+file = files/MonkeyDoom-0.1.ts3_plugin
+size = 3861114
+sha256 = cea70c6d099108daf57dcdf2165ad13d28c68321286591bc993711560ae8c3e0
+about = One can't see, one can't hear, one can't speak. Defuse the bomb on the hyperdrive.
+new = New game: three monkeys, one bomb. One can't see, one can't hear, one can't speak.
+kind = game
+colour = #4a5b50
+lock = yes
+pic = pictures/monkey-doom-41c4754f.jpg
 
 [shell-be-right]
 name = She'll Be Right
