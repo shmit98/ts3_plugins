@@ -168,17 +168,17 @@ pic = pictures/croc-park-641900f2.jpg
 
 [ytwatch]
 name = YouTube Watch Together
-version = 2.2
+version = 3.0
 dll = ytwatch_win64.dll
-file = files/YouTubeWatchTogether-2.2.ts3_plugin
-size = 167419
-sha256 = ff139ffd72b8d6abe0ae7c2490804b98bec80622f83950ac0d840ce80d03d7e2
-dllsha256 = 3337dec879903ac40146018b8b95dfbcd9c4857a54a13f82d9340d69f65b5980
+file = files/YouTubeWatchTogether-3.0.ts3_plugin
+size = 283373
+sha256 = 6838677b06342f4d2b1c0b163d13b2dfa2d632f4f9aebf498d7f8313337daa64
 about = Watch YouTube in sync with everyone in your channel. Paste a link, press play, and it stays together.
+new = A shared queue: add videos and whole playlists, play next, drag to reorder, shuffle and repeat. New look, see who is watching, and videos stay closer in step.
 kind = utility
+pic = pictures/ytwatch-523ce155.jpg
 colour = #a3262f
 lock = yes
-pic = pictures/ytwatch-e135fe8d.jpg
 
 [monkey-doom]
 name = Monkey See Monkey Doom
