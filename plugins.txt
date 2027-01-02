@@ -277,3 +277,17 @@ kind = game
 pic = pictures/last-servo-standing-1a231526.jpg
 colour = #7d2430
 lock = yes
+
+[bulldust]
+name = Bulldust
+version = 0.1.0
+dll = bulldust_win64.dll
+file = files/Bulldust-0.1.0.ts3_plugin
+size = 9238809
+sha256 = dda7d5bc51b96abc9dc1c329d8ff33c4812a4e3a426bfd4c7f4ea391355a1ad1
+about = Cards, dice and lies at the worst pub in Australia. Seven games, one revolver. 2 to 6 at the table, 8 in the room.
+new = First version: seven bluffing games in the worst pub in Australia
+kind = game
+colour = #1f4a38
+lock = yes
+pic = pictures/bulldust-0f306fd6.jpg
