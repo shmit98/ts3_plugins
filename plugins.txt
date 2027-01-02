@@ -45,13 +45,13 @@ lock = yes
 
 [scurvy-dogs]
 name = Scurvy Dogs
-version = 0.4
+version = 0.5
 dll = scurvy_dogs_win64.dll
-file = files/ScurvyDogs-0.4.ts3_plugin
-size = 7023833
-sha256 = 7a83a84f1702344753a8d2c03e21ebbe98e0b2672395792d5ad32a0f92bbdd34
+file = files/ScurvyDogs-0.5.ts3_plugin
+size = 7027320
+sha256 = 21aaa55ce2d72da4aa2119d7c059b72a8c86f42ec429cf9f97835cf8ed0f1586
 about = Two ships, two crews. Sink the other lot with cannons, kegs and cutlasses.
-new = Real sound effects: cannons, muskets, cutlasses, creaking timber and more
+new = Everyone v the computer, host can move people, snipe while zoomed in, sharper computer muskets
 kind = game
 pic = pictures/scurvy-dogs-00af6293.jpg
 colour = #27446e
