@@ -3,17 +3,17 @@ format = 1
 
 [bunnings-bandits]
 name = Bunnings Bandits
-version = 0.2.1
+version = 0.3
 dll = bunnings_bandits_win64.dll
-file = files/BunningsBandits-0.2.1.ts3_plugin
-size = 3397222
-sha256 = a10ee1704a70ea419a2dd06b9cd8f27bbcd94dffc9dcea294216e9ef5c164cee
+file = files/BunningsBandits-0.3.ts3_plugin
+size = 6783991
+sha256 = 4582682a46a3e47100f6e270d4727d928b1edf420e59ecda538ba4d1439ae0df
 about = Steal a barbecue while a friend plays security. Blend in with the nannas.
-new = Checks with Game Shed that everyone has the same version.
+new = Real music and recorded sound effects, and the music drops when someone talks.
+kind = game
+pic = pictures/bunnings-bandits-341ef9f2.jpg
 colour = #1d6b4f
 lock = yes
-pic = pictures/bunnings-bandits-341ef9f2.jpg
-kind = game
 
 [hopkart]
 name = HopKart
