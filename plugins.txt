@@ -154,17 +154,17 @@ pic = pictures/tron-499d9831.jpg
 
 [croc-park]
 name = Croc Park
-version = 0.1
+version = 0.2
 dll = croc_park_win64.dll
-file = files/CrocPark-0.1.ts3_plugin
-size = 8009296
-sha256 = 78e0a1aea4cb2b9bf60e1653e664a8cec5ceddb530526e2933058ff59adf5d61
+file = files/CrocPark-0.2.ts3_plugin
+size = 7443014
+sha256 = 77bd46bd36b7488579dc995342a9737fad1657f037a6d967efdf28d2ab1781ca
 about = Deathrun in a flooded crocodile park. Everyone runs, one player sets off the traps. Up to 12 people.
-new = First version. Twelve traps, three duels and a croc called Big Kev.
+new = No more AI voice. The front office now puts up cards to read.
 kind = game
+pic = pictures/croc-park-641900f2.jpg
 colour = #2f4a32
 lock = yes
-pic = pictures/croc-park-641900f2.jpg
 
 [ytwatch]
 name = YouTube Watch Together
