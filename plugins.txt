@@ -193,3 +193,17 @@ kind = game
 colour = #8a3a22
 lock = yes
 pic = pictures/tin-can-alley-698dbb5b.jpg
+
+[monkey-doom]
+name = Monkey See Monkey Doom
+version = 0.1
+dll = monkey_doom_win64.dll
+file = files/MonkeyDoom-0.1.ts3_plugin
+size = 3861114
+sha256 = cea70c6d099108daf57dcdf2165ad13d28c68321286591bc993711560ae8c3e0
+about = One can't see, one can't hear, one can't speak. Defuse the bomb on the hyperdrive.
+new = New game: three monkeys, one bomb. One can't see, one can't hear, one can't speak.
+kind = game
+colour = #4a5b50
+lock = yes
+pic = pictures/monkey-doom-41c4754f.jpg
