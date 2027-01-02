@@ -179,3 +179,17 @@ kind = utility
 pic = pictures/ytwatch-523ce155.jpg
 colour = #a3262f
 lock = yes
+
+[tin-can-alley]
+name = Tin Can Alley
+version = 0.1
+dll = tin_can_alley_win64.dll
+file = files/TinCanAlley-0.1.ts3_plugin
+size = 1603173
+sha256 = 5f23642f9713ad3c7c40ea13bb1fa2b7cd91602ec03934c139890dc7c2a29c0b
+about = Aim trainer with the real sprays and movement of CS:GO, Rust and TF2. Seven drills, 30 guns, channel scores and shoot-offs.
+new = First version. Sprays and movement from CS:GO, Rust and TF2, seven drills, and shoot-offs with your channel.
+kind = game
+colour = #8a3a22
+lock = yes
+pic = pictures/tin-can-alley-698dbb5b.jpg
