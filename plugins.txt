@@ -31,17 +31,17 @@ lock = yes
 
 [last-shift]
 name = Last Shift
-version = 0.1.1
+version = 0.1.2
 dll = last_shift_win64.dll
-file = files/LastShift-0.1.1.ts3_plugin
-size = 6097198
-sha256 = 853686501a37aaa89e47580937593d3b67e59609d934d6fe6699813aa88a4db8
+file = files/LastShift-0.1.2.ts3_plugin
+size = 9266294
+sha256 = 74d2b94208c7b7cad7bae344c0ae690f14f9837607796579a1ad1d33ff511a6c
 about = Night shift in a gold mine, with something else down there. Three to eight workers, one way out.
-new = Checks with Game Shed that everyone has the same version.
+new = Looping music for the mine and the menu, recorded sound effects, a Music slider, and steadier volume.
+kind = game
+pic = pictures/last-shift-cde6bb4c.jpg
 colour = #35302e
 lock = yes
-pic = pictures/last-shift-cde6bb4c.jpg
-kind = game
 
 [scurvy-dogs]
 name = Scurvy Dogs
