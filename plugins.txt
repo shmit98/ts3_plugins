@@ -210,17 +210,17 @@ lock = yes
 
 [shell-be-right]
 name = She'll Be Right
-version = 0.1
+version = 0.2
 dll = shell_be_right_win64.dll
-file = files/ShellBeRight-0.1.ts3_plugin
-size = 2749496
-sha256 = 1553adc83310cb23f4515b205ed81cddf42a0c3cc7f82e3009dc1976ea28e537
+file = files/ShellBeRight-0.2.ts3_plugin
+size = 5594252
+sha256 = 9486deca32cb27259ca1d13987ea927d69deddd68f6bc05157b6c72cbd4e973b
 about = Crew a clapped-out spaceship with up to five mates. Guns, shield, wheel and a very big barbie.
-new = First version: 8 stages, 4 bosses, up to six in the crew
+new = Proper recorded music, and real sound effects for the guns, explosions, shield, warp and more.
 kind = game
+pic = pictures/shell-be-right-0aab3028.jpg
 colour = #1f6f72
 lock = yes
-pic = pictures/shell-be-right-0aab3028.jpg
 
 [six-and-out]
 name = Six and Out
