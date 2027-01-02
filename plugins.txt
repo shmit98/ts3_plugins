@@ -266,13 +266,13 @@ lock = yes
 
 [last-servo-standing]
 name = Last Servo Standing
-version = 0.2
+version = 0.2.1
 dll = last_servo_standing_win64.dll
-file = files/LastServoStanding-0.2.ts3_plugin
-size = 10726467
-sha256 = e31c9835a4a5c8f412afbaad6b7eb7108e8d0eee38ee16899294c97b26d7af4f
+file = files/LastServoStanding-0.2.1.ts3_plugin
+size = 10279364
+sha256 = d901b365c434f1c7155d0e82a2d03c0177f98f0a17ca358d93d93575ca475189
 about = Co-op zombie survival at an outback servo. Board up by day, hold it by night. Up to 8 people.
-new = New music for the nights, and a heavier tune when a boss is coming
+new = No more AI voice: Bev's radio messages are now cards on the screen
 kind = game
 pic = pictures/last-servo-standing-1a231526.jpg
 colour = #7d2430
