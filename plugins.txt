@@ -196,17 +196,17 @@ lock = yes
 
 [monkey-doom]
 name = Monkey See Monkey Doom
-version = 0.1
+version = 0.2
 dll = monkey_doom_win64.dll
-file = files/MonkeyDoom-0.1.ts3_plugin
-size = 3861114
-sha256 = cea70c6d099108daf57dcdf2165ad13d28c68321286591bc993711560ae8c3e0
+file = files/MonkeyDoom-0.2.ts3_plugin
+size = 6639818
+sha256 = 62aec4841f90b420639ca46faa71022926020c417b5c3850f69d91715747e92b
 about = One can't see, one can't hear, one can't speak. Defuse the bomb on the hyperdrive.
-new = New game: three monkeys, one bomb. One can't see, one can't hear, one can't speak.
+new = Proper music for the menu and the rounds, new sound effects, and a gentler volume all round.
 kind = game
+pic = pictures/monkey-doom-41c4754f.jpg
 colour = #4a5b50
 lock = yes
-pic = pictures/monkey-doom-41c4754f.jpg
 
 [shell-be-right]
 name = She'll Be Right
