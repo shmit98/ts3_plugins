@@ -252,13 +252,13 @@ lock = yes
 
 [bin-night]
 name = Bin Night
-version = 0.3
+version = 0.3.1
 dll = bin_night_win64.dll
-file = files/BinNight-0.3.ts3_plugin
-size = 6587383
-sha256 = c3075e0d175339008feef2a98c4f3035520663ca2b2cf3184219a13133fab046
+file = files/BinNight-0.3.1.ts3_plugin
+size = 6601839
+sha256 = 01d51a751db29c52931ac5fb6027a8d76e438a2cbb3c210be2e709b89533dd53
 about = Prop hunt in a small town. Hide as household rubbish while inspectors listen for your real voice. Up to 12 people.
-new = Proper recorded sound effects
+new = Smoother looping sounds
 kind = game
 pic = pictures/bin-night-c3672188.jpg
 colour = #a5301f
