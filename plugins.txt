@@ -238,13 +238,13 @@ lock = yes
 
 [pub-golf]
 name = Pub Golf
-version = 0.2
+version = 0.3
 dll = pub_golf_win64.dll
-file = files/PubGolf-0.2.ts3_plugin
-size = 8011305
-sha256 = 6411f3570aa17d6f51166d480e099e96b7f1ec3da318587ebaeadacd8b3f2d37
+file = files/PubGolf-0.3.ts3_plugin
+size = 7573999
+sha256 = 53dd18fdb838f4ce941ba89a3a5c13c48a0ef73440c48f8b4db7e4d3728494f7
 about = Mini golf through an Aussie pub, with everyone putting at once. Up to 8 people.
-new = New pub rock soundtrack, with its own volume slider.
+new = The publican is on cards now, no more AI voice.
 kind = game
 pic = pictures/pub-golf-d019b54c.jpg
 colour = #12362b
