@@ -154,13 +154,13 @@ pic = pictures/tron-499d9831.jpg
 
 [croc-park]
 name = Croc Park
-version = 0.4
+version = 0.5
 dll = croc_park_win64.dll
-file = files/CrocPark-0.4.ts3_plugin
-size = 9570437
-sha256 = e3fa1877adb84a3715794c83dd6459df30840b3a1bb67c180bb2f9137c0fb479
+file = files/CrocPark-0.5.ts3_plugin
+size = 9570806
+sha256 = d028b9d7357296ebbad09f0720c2e948d2506113b4f87c143fb790731c965533
 about = Deathrun in a flooded crocodile park. Everyone runs, one player sets off the traps. Up to 12 people.
-new = The fan, motor, swamp and rolling sounds now loop smoothly instead of starting over.
+new = Kev on the park speakers is never louder than they really talk.
 kind = game
 pic = pictures/croc-park-641900f2.jpg
 colour = #2f4a32
