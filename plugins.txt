@@ -168,13 +168,13 @@ lock = yes
 
 [ytwatch]
 name = YouTube Watch Together
-version = 3.0
+version = 3.1
 dll = ytwatch_win64.dll
-file = files/YouTubeWatchTogether-3.0.ts3_plugin
-size = 283373
-sha256 = 6838677b06342f4d2b1c0b163d13b2dfa2d632f4f9aebf498d7f8313337daa64
-about = Watch YouTube in sync with everyone in your channel. Paste a link, press play, and it stays together.
-new = A shared queue: add videos and whole playlists, play next, drag to reorder, shuffle and repeat. New look, see who is watching, and videos stay closer in step.
+file = files/YouTubeWatchTogether-3.1.ts3_plugin
+size = 422282
+sha256 = c48613ddbd833a68b294748aa12cb62478704611dc90a8e2b53ab140c0a17a21
+about = Watch YouTube or your own Jellyfin in sync with everyone in your channel. Queue things up, press play, and it stays together.
+new = Watch your own Jellyfin too: sign in, browse, and queue films and episodes for the channel. Friends don't need an account and never see your login.
 kind = utility
 pic = pictures/ytwatch-523ce155.jpg
 colour = #a3262f
