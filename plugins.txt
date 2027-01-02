@@ -17,17 +17,17 @@ kind = game
 
 [hopkart]
 name = HopKart
-version = 0.3.2
+version = 0.4
 dll = hopkart_win64.dll
-file = files/HopKart-0.3.2.ts3_plugin
-size = 5962182
-sha256 = 6adcd2d83f1238f8b5755acf1cb658ca9fdf874caa7b13e3e294f555c9a6bdfb
+file = files/HopKart-0.4.ts3_plugin
+size = 9007960
+sha256 = 0c2a606d86afdb88f43677b3c24d24b532997d1afa695758083bec6d8d45284c
 about = Kart racing with your channel. Hop, drift and throw Jelly at your friends.
-new = Checks with Game Shed that everyone has the same version.
+new = New race and menu music, and it dips when someone talks.
+kind = game
+pic = pictures/hopkart-0bf493eb.jpg
 colour = #1f6f8b
 lock = yes
-pic = pictures/hopkart-0bf493eb.jpg
-kind = game
 
 [last-shift]
 name = Last Shift
