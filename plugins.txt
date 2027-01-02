@@ -182,17 +182,17 @@ lock = yes
 
 [tin-can-alley]
 name = Tin Can Alley
-version = 0.1
+version = 0.2
 dll = tin_can_alley_win64.dll
-file = files/TinCanAlley-0.1.ts3_plugin
-size = 1603173
-sha256 = 5f23642f9713ad3c7c40ea13bb1fa2b7cd91602ec03934c139890dc7c2a29c0b
+file = files/TinCanAlley-0.2.ts3_plugin
+size = 3202664
+sha256 = 76933e782cb7fac0a6ab366a9bfe667932dd218f77439af98bfb9c3c1685058b
 about = Aim trainer with the real sprays and movement of CS:GO, Rust and TF2. Seven drills, 30 guns, channel scores and shoot-offs.
-new = First version. Sprays and movement from CS:GO, Rust and TF2, seven drills, and shoot-offs with your channel.
+new = Recorded gun and effect sounds, footsteps, and menu music with its own volume slider.
 kind = game
+pic = pictures/tin-can-alley-698dbb5b.jpg
 colour = #8a3a22
 lock = yes
-pic = pictures/tin-can-alley-698dbb5b.jpg
 
 [monkey-doom]
 name = Monkey See Monkey Doom
