@@ -17,13 +17,13 @@ kind = game
 
 [hopkart]
 name = HopKart
-version = 0.4
+version = 0.4.1
 dll = hopkart_win64.dll
-file = files/HopKart-0.4.ts3_plugin
-size = 9007960
-sha256 = 0c2a606d86afdb88f43677b3c24d24b532997d1afa695758083bec6d8d45284c
+file = files/HopKart-0.4.1.ts3_plugin
+size = 9007244
+sha256 = 040c208596282143a19f75442723cd5fbd9db62bec44edc9e98dc755bd244287
 about = Kart racing with your channel. Hop, drift and throw Jelly at your friends.
-new = New race and menu music, and it dips when someone talks.
+new = Quieter, softer engines, with their own volume slider.
 kind = game
 pic = pictures/hopkart-0bf493eb.jpg
 colour = #1f6f8b
